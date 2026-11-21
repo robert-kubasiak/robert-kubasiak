@@ -11,8 +11,8 @@ I study **Computer Science and Intelligent Systems** at **AGH University of Krak
 [![My Skills](https://skillicons.dev/icons?i=py,cpp,java,mysql,git,github,php,go,js,css)](https://skillicons.dev)
 
 ## 🪴 What I'm Building
-- **Social Analytics Backend (Go):** A hands-on project to learn idiomatic Go, RESTful API design, database modeling, and aggregating user/content statistics.
 - **AGH Coursework & Labs:** Implementing algorithms, low-level/systems programming, and data/intelligent systems tasks in C++ and Python.
+- **Social Analytics Backend (Go):** A hands-on project to learn idiomatic Go, RESTful API design, database modeling, and aggregating user/content statistics.
 
 ## 📫 Contact:
 🔗 Linkedin: [Robert Kubasiak](https://www.linkedin.com/in/robert-kubasiak-51a606278/)<br>

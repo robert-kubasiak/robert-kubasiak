@@ -6,6 +6,7 @@ I study **Computer Science and Intelligent Systems** at **AGH University of Krak
 ## 🚀 Tech Stack
 **Core & University Work:** Python, C, Java, SQL (MySQL), Git  
 **Currently Exploring:** REST API design, backend architecture and Golang fundamentals
+
 **Familiar With:**
 
 [![My Skills](https://skillicons.dev/icons?i=py,cpp,php,mysql,c,java,js,css,git,github)](https://skillicons.dev)
